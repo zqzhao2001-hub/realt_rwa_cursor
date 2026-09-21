@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Marlowe Apartments",
+    "location": "Detroit, MI",
+    "totalValue": 125000,
+    "tokenPrice": 50,
+    "apy": 11.2,
+    "propertyType": "Multi-Family",
+    "monthlyRent": 1450,
+    "soldTokens": 1800,
+    "totalTokens": 2500
+  },
+  {
+    "name": "Fullerton Avenue Residence",
+    "location": "Chicago, IL",
+    "totalValue": 289000,
+    "tokenPrice": 52.5,
+    "apy": 9.8,
+    "propertyType": "Single-Family",
+    "monthlyRent": 2100,
+    "soldTokens": 4200,
+    "totalTokens": 5505
+  },
+  {
+    "name": "Greenfield Heights",
+    "location": "Detroit, MI",
+    "totalValue": 98000,
+    "tokenPrice": 50,
+    "apy": 14.6,
+    "propertyType": "Multi-Family",
+    "monthlyRent": 1200,
+    "soldTokens": 1500,
+    "totalTokens": 1960
+  },
+  {
+    "name": "Oakwood Manor",
+    "location": "Toledo, OH",
+    "totalValue": 175000,
+    "tokenPrice": 51.25,
+    "apy": 10.5,
+    "propertyType": "Single-Family",
+    "monthlyRent": 1650,
+    "soldTokens": 2800,
+    "totalTokens": 3414
+  },
+  {
+    "name": "Cadillac Square Lofts",
+    "location": "Detroit, MI",
+    "totalValue": 450000,
+    "tokenPrice": 55,
+    "apy": 8.9,
+    "propertyType": "Commercial",
+    "monthlyRent": 3800,
+    "soldTokens": 6500,
+    "totalTokens": 8181
+  },
+  {
+    "name": "Riverside Terrace",
+    "location": "Cleveland, OH",
+    "totalValue": 210000,
+    "tokenPrice": 50,
+    "apy": 12.3,
+    "propertyType": "Multi-Family",
+    "monthlyRent": 2400,
+    "soldTokens": 3200,
+    "totalTokens": 4200
+  }
+]

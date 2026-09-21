@@ -1,0 +1,56 @@
+
+!.env.example
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+# Prisma
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# debug
+# dependencies
+# embedding service venv
+# env files (can opt-in for committing if needed)
+# misc
+# next.js
+# production
+# synced ignore
+# testing
+# typescript
+# uploads
+# vercel
+*.pem
+*.tsbuildinfo
+*私钥*
+.DS_Store
+.env
+.env*
+.env.*
+.next/
+.pnp.*
+.pnpm-debug.log*
+.turbo/
+.vercel
+.yarn/*
+/.next/
+/.pnp
+/build
+/coverage
+/lib/generated/prisma
+/node_modules
+/out/
+LOCAL_SECRETS*
+build/
+dist/
+embedding-service/__pycache__/
+embedding-service/venv/
+lib/generated/
+next-env.d.ts
+node_modules/
+npm-debug.log*
+prisma/dev.db
+prisma/vectors.db
+prisma/vectors.db-shm
+prisma/vectors.db-wal
+public/uploads/
+yarn-debug.log*
+yarn-error.log*
